@@ -1,0 +1,103 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DBSqlite.MainPage"
+             BackgroundColor="#121212">
+
+    <StackLayout Padding="20">
+        <!-- Encabezado -->
+        <Frame BackgroundColor="#6200EA" Padding="24" CornerRadius="20" HasShadow="True">
+            <Label Text="Party Finder"
+                   HorizontalTextAlignment="Center"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="White"/>
+        </Frame>
+
+        <!-- Entradas -->
+        <Frame BackgroundColor="#1E1E1E" Padding="15" CornerRadius="15" Margin="0,20,0,10">
+            <StackLayout Spacing="10">
+                <Entry x:Name="txtUsuarioId" IsVisible="false"/>
+                <Entry x:Name="txtNombre" Placeholder="Nombre" PlaceholderColor="#888" TextColor="White"/>
+                <Entry x:Name="txtApellido" Placeholder="Apellido" PlaceholderColor="#888" TextColor="White"/>
+                <Entry x:Name="txtEmail" Placeholder="Email" PlaceholderColor="#888" TextColor="White" Keyboard="Email"/>
+                <Entry x:Name="txtPassword" Placeholder="Contraseña" IsPassword="True" PlaceholderColor="#888" TextColor="White"/>
+            </StackLayout>
+        </Frame>
+
+        <!-- Botones -->
+        <Button x:Name="btnRegistrar"
+                Text="Registrar Usuario"
+                Clicked="btnRegistrar_Clicked"
+                BackgroundColor="#03DAC5"
+                TextColor="Black"
+                FontAttributes="Bold"
+                CornerRadius="25"
+                HeightRequest="50"
+                Margin="0,0,0,10"/>
+
+        <Button x:Name="btnActualizar"
+                Text="Actualizar Usuario"
+                Clicked="btnActualizar_Clicked"
+                IsVisible="false"
+                BackgroundColor="#03DAC5"
+                TextColor="Black"
+                FontAttributes="Bold"
+                CornerRadius="25"
+                HeightRequest="50"
+                Margin="0,0,0,10"/>
+
+        <Button x:Name="btnVolver"
+                Text="Volver Atrás"
+                Clicked="btnVolver_Clicked"
+                IsVisible="false"
+                BackgroundColor="#BB86FC"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="25"
+                HeightRequest="50"
+                Margin="0,0,0,10"/>
+
+        <Button x:Name="btnEliminar"
+                Text="Eliminar Usuario"
+                Clicked="btnEliminar_Clicked"
+                IsVisible="false"
+                BackgroundColor="#CF6679"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="25"
+                HeightRequest="50"
+                Margin="0,0,0,10"/>
+
+        <!-- Lista -->
+        <Label Text="Usuarios Registrados"
+               FontAttributes="Bold"
+               FontSize="20"
+               TextColor="#BB86FC"
+               Margin="0,10,0,10"/>
+
+        <ListView x:Name="lisUsuarios"
+                  BackgroundColor="#1E1E1E"
+                  HasUnevenRows="True"
+                  SeparatorVisibility="None"
+                  Margin="0,0,0,20"
+                  ItemSelected="lisUsuarios_ItemSelected">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame BackgroundColor="#2C2C2C"
+                               CornerRadius="15"
+                               Margin="5"
+                               Padding="10"
+                               HasShadow="True">
+                            <StackLayout>
+                                <Label Text="{Binding Nombre}" FontAttributes="Bold" FontSize="18" TextColor="#03DAC5"/>
+                                <Label Text="{Binding Apellido}" TextColor="#FFFFFF" FontSize="16"/>
+                                <Label Text="{Binding Email}" TextColor="#B0BEC5" FontSize="14"/>
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackLayout>
+</ContentPage>

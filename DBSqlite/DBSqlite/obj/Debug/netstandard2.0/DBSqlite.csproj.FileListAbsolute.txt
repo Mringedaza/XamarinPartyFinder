@@ -1,0 +1,15 @@
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\bin\Debug\netstandard2.0\DBSqlite.deps.json
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\bin\Debug\netstandard2.0\DBSqlite.dll
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\bin\Debug\netstandard2.0\ref\DBSqlite.dll
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\bin\Debug\netstandard2.0\DBSqlite.pdb
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.dll
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\refint\DBSqlite.dll
+C:\Users\Usuario\source\repos\DBSqlite\DBSqlite\DBSqlite\obj\Debug\netstandard2.0\DBSqlite.pdb
